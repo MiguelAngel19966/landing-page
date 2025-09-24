@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="styles.css" rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Oswald:wght@200..700&family=Playwrite+AU+NSW:wght@100..400&display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Orbitron:wght@700&family=VT323&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.css">
+
+</head>
+
+<body>
+
+    <!-- HEADER - NAVBAR -->
+    <header class="header">
+        <div class="navbar">
+            <nav class="menu">
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#caracteristicas">Personajes</a></li>
+                    <li><a href="#trailer">Caracteristicas</a></li>
+                    <li><a href="#galeria">Items</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="inicio">
+        <div class="hero-content">
+            <h1 class="hero-title">Shadow Quest</h1>
+            <div class="hero-left">
+                <figure class="figure">
+                    <img src="./imagenes/shadowquest.png" alt="logo">
+                    <figcaption class="description">
+                        Embárcate en una aventura indie inolvidable
+                    </figcaption>
+                </figure>
+            </div>
+
+            <div class="hero-right">
+                <div class="hero-buttons">
+                    <button class="btn" onclick="location.href='#descargar'">Descargar</button>
+                    <button class="btn btn-secondary" onclick="location.href='#caracteristicas'">Conocer más</button>
+                </div>
+            </div>
+
+    </section>
+
+    <!-- CHARACTERS SECTION -->
+    <section class="character">
+        <h2 class="character-title">Los Héroes de la Aventura</h2>
+        <div class="character-info">
+
+            <figure class="warrior">
+                <img class="pic" src="./imagenes/warior.jpg" alt="Guerrero del norte con espada y escudo">
+                <figcaption class="lore">
+                    <h3>Guerrero</h3>
+                    Criado en las tierras del norte, jura proteger al reino con su fuerza inquebrantable. Su honor es su
+                    mayor arma.
+                </figcaption>
+            </figure>
+
+            <figure class="archer">
+                <img class="pic" src="./imagenes/archer.png" alt="Arquera de los bosques prohibidos con arco">
+                <figcaption class="lore">
+                    <h3>Arquera</h3>
+                    Vagó por los bosques prohibidos desde niña. Sus flechas nunca fallan y su mirada es tan afilada como
+                    su arco.
+                </figcaption>
+            </figure>
+
+            <figure class="wizard">
+                <img class="pic" src="./imagenes/wizard.png" alt="Mago aprendiz de la torre de cristal">
+                <figcaption class="lore">
+                    <h3>Mago</h3>
+                    Discípulo de la antigua torre de cristal, arriesga su vida desatando conjuros que pocos mortales
+                    comprenden.
+                </figcaption>
+            </figure>
+
+            <figure class="cleric">
+                <img class="pic" src="./imagenes/cleric.png" alt="Clériga bendecida por los dioses">
+                <figcaption class="lore">
+                    <h3>Clériga</h3>
+                    Bendecida por los dioses, recorre el mundo curando heridas y sellando la oscuridad que amenaza con
+                    devorar todo.
+                </figcaption>
+            </figure>
+
+        </div>
+    </section>
+    <section class="features">
+        <h3 class="how-title">¿Cómo se Juega?</h3>
+        <div class="how-to-play">
+
+            <div class="how-steps">
+                <div class="step">
+                    <i class="bi bi-joystick"></i>
+                    <h4>Explora</h4>
+                    <p>Recorre mapas llenos de enemigos y secretos.</p>
+                </div>
+                <div class="step">
+                    <i class="bi bi-shield"></i>
+                    <h4>Combate</h4>
+                    <p>Usa habilidades únicas de tu héroe en batallas dinámicas.</p>
+                </div>
+                <div class="step">
+                    <i class="bi bi-arrow-up-circle"></i>
+                    <h4>Mejora</h4>
+                    <p>Sube de nivel, consigue armas y desbloquea poderes.</p>
+                </div>
+                <div class="step">
+                    <i class="bi bi-people"></i>
+                    <h4>Coopera</h4>
+                    <p>Juega junto a amigos o enfréntate a otros jugadores.</p>
+                </div>
+            </div>
+        </div>
+
+        <h3 class="title-maps">Mapas</h3>
+        <div class="maps">
+
+            <figure class="figure">
+                <img class="map-img" src="./imagenes/map.png">
+                <figcaption>Mundo abierto</figcaption>
+            </figure>
+            
+            <figure class="figure">
+                <img class="map-img"  src="./imagenes/dungeon.png">
+                <figcaption>Calabozos</figcaption>
+            </figure>
+            
+            <figure class="figure">
+                <img class="map-img"  src="./imagenes/mountain.png">
+                <figcaption>Naturaleza</figcaption>
+            </figure>
+
+            <figure class="figure">
+                <img class="map-img"  src="./imagenes/town.png">
+                <figcaption>El pueblo</figcaption>
+            </figure>
+        </div>
+    </section>
+
+    <!-- ITEMS / OBJETOS -->
+    <section class="itemss">
+        <h2 class="title-items">Items</h2>
+        <div class="items-pics">
+
+            <figure class="items">
+                <img class="item" src="./imagenes/item1.png">
+                <figcaption class="item-text">
+                    “Una hoja afilada forjada para héroes valientes.”
+                </figcaption>
+            </figure>
+
+            <figure class="items">
+                <img class="item" src="./imagenes/item2.png">
+                <figcaption class="item-text">
+                    “Protege al portador de ataques enemigos.”
+                </figcaption>
+            </figure>
+            
+            <figure class="items">
+                <img class="item" src="./imagenes/item3.png">
+                <figcaption class="item-text">
+                    “Canaliza el poder arcano en cada hechizo.”
+                </figcaption>
+            </figure>
+            
+            <figure class="items figure">
+                <img class="item" src="./imagenes/item4.png">
+                <figcaption class="item-text">
+                    “Ideal para ataques rápidos a distancia.”
+                </figcaption>
+            </figure>
+
+            <figure class="items">
+                <img class="item" src="./imagenes/item5.png">
+                <figcaption class="item-text">
+                    “Restaura la salud en medio de la batalla.”
+                </figcaption>
+            </figure>
+
+            <figure class="items">
+                <img class="item" src="./imagenes/item6.png">
+                <figcaption class="item-text">
+                    “Un cofre lleno de riquezas y secretos.”
+                </figcaption>
+            </figure>
+        </div>
+
+    </section>
+
+    <!-- FOOTER --> 
+    <footer class="footer">
+        <div class="footer-main">
+            <div class="redes">
+                <a href="#" class="icono">
+                    <i class="bi bi-facebook"></i> Facebook
+                </a>
+                <a href="#" class="icono">
+                    <i class="bi bi-twitter"></i> Twitter
+                </a>
+                <a href="#" class="icono">
+                    <i class="bi bi-instagram"></i> Instagram
+                </a>
+                <a href="#" class="icono">
+                    <i class="bi bi-tiktok"></i>TikTok
+                </a>
+            </div>
+
+            <div class="derechos">
+                <p>Todos los derechos reservados</p>
+            </div>
+        </div>
+    </footer>
+
+
+</body>
+</html>
